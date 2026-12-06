@@ -1,0 +1,8 @@
+*.md text eol=lf
+*.json text eol=lf
+*.sql text eol=lf
+*.py text eol=lf
+*.db binary
+*.sqlite binary
+*.zip binary
+*.pyz binary
